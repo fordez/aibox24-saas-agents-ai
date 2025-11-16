@@ -1,0 +1,5 @@
+{
+  "name": "Aibox24",
+  "description": "A sleek, multi-step onboarding process for setting up an AI-powered agent integrated with WhatsApp. Guides users through API key configuration, agent setup, and subscription.",
+  "requestFramePermissions": []
+}
